@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Crypto perpetual futures funding rates aggregated from Binance, Bybit, and OKX",
-    "updated_utc": "2026-12-18T22:34:48.791766+00:00",
+    "updated_utc": "2026-12-19T01:50:07.899609+00:00",
     "sources": [
       "Binance",
       "Bybit",
@@ -25,27 +25,27 @@
     {
       "asset": "BTC",
       "exchange": "OKX",
-      "rate_%": 0.006732,
-      "next_funding": "00:00 UTC",
-      "fetched_at": "2026-12-18T22:34:46.984026+00:00",
+      "rate_%": 0.005907,
+      "next_funding": "08:00 UTC",
+      "fetched_at": "2026-12-19T01:50:05.950637+00:00",
       "signal": "\u26aa NORMAL",
       "spread_%": null
     },
     {
       "asset": "ETH",
       "exchange": "OKX",
-      "rate_%": 0.001563,
-      "next_funding": "00:00 UTC",
-      "fetched_at": "2026-12-18T22:34:47.190223+00:00",
+      "rate_%": 0.007476,
+      "next_funding": "08:00 UTC",
+      "fetched_at": "2026-12-19T01:50:06.171486+00:00",
       "signal": "\u26aa NORMAL",
       "spread_%": null
     },
     {
       "asset": "SOL",
       "exchange": "OKX",
-      "rate_%": 0.006886,
-      "next_funding": "00:00 UTC",
-      "fetched_at": "2026-12-18T22:34:47.401976+00:00",
+      "rate_%": 0.01,
+      "next_funding": "08:00 UTC",
+      "fetched_at": "2026-12-19T01:50:06.388337+00:00",
       "signal": "\u26aa NORMAL",
       "spread_%": null
     },
@@ -53,8 +53,8 @@
       "asset": "BNB",
       "exchange": "OKX",
       "rate_%": 0.01,
-      "next_funding": "00:00 UTC",
-      "fetched_at": "2026-12-18T22:34:47.603486+00:00",
+      "next_funding": "08:00 UTC",
+      "fetched_at": "2026-12-19T01:50:06.609485+00:00",
       "signal": "\u26aa NORMAL",
       "spread_%": null
     },
@@ -62,8 +62,8 @@
       "asset": "XRP",
       "exchange": "OKX",
       "rate_%": 0.01,
-      "next_funding": "00:00 UTC",
-      "fetched_at": "2026-12-18T22:34:47.798965+00:00",
+      "next_funding": "08:00 UTC",
+      "fetched_at": "2026-12-19T01:50:06.818273+00:00",
       "signal": "\u26aa NORMAL",
       "spread_%": null
     },
@@ -71,26 +71,26 @@
       "asset": "DOGE",
       "exchange": "OKX",
       "rate_%": 0.01,
-      "next_funding": "00:00 UTC",
-      "fetched_at": "2026-12-18T22:34:47.993309+00:00",
+      "next_funding": "08:00 UTC",
+      "fetched_at": "2026-12-19T01:50:07.027504+00:00",
       "signal": "\u26aa NORMAL",
       "spread_%": null
     },
     {
       "asset": "AVAX",
       "exchange": "OKX",
-      "rate_%": 0.01,
-      "next_funding": "00:00 UTC",
-      "fetched_at": "2026-12-18T22:34:48.191253+00:00",
+      "rate_%": 0.008583,
+      "next_funding": "08:00 UTC",
+      "fetched_at": "2026-12-19T01:50:07.241179+00:00",
       "signal": "\u26aa NORMAL",
       "spread_%": null
     },
     {
       "asset": "LINK",
       "exchange": "OKX",
-      "rate_%": 0.006227,
-      "next_funding": "00:00 UTC",
-      "fetched_at": "2026-12-18T22:34:48.385751+00:00",
+      "rate_%": 0.008111,
+      "next_funding": "08:00 UTC",
+      "fetched_at": "2026-12-19T01:50:07.451519+00:00",
       "signal": "\u26aa NORMAL",
       "spread_%": null
     },
@@ -98,8 +98,8 @@
       "asset": "ARB",
       "exchange": "OKX",
       "rate_%": 0.01,
-      "next_funding": "00:00 UTC",
-      "fetched_at": "2026-12-18T22:34:48.585810+00:00",
+      "next_funding": "08:00 UTC",
+      "fetched_at": "2026-12-19T01:50:07.675825+00:00",
       "signal": "\u26aa NORMAL",
       "spread_%": null
     },
@@ -107,8 +107,8 @@
       "asset": "OP",
       "exchange": "OKX",
       "rate_%": 0.01,
-      "next_funding": "00:00 UTC",
-      "fetched_at": "2026-12-18T22:34:48.784365+00:00",
+      "next_funding": "08:00 UTC",
+      "fetched_at": "2026-12-19T01:50:07.893474+00:00",
       "signal": "\u26aa NORMAL",
       "spread_%": null
     }
